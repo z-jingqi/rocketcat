@@ -9,4 +9,4 @@
 
 每个故事单独放在 `stories/` 下，用编号与短名称建目录。通过审核的 Blender 源文件如需入库，放在对应故事目录；临时渲染、缓存和生成废片不入库。
 
-制作参考：[Blender 白模与 Seedance 2.5 镜头预演](docs/blender-seedance-previs.md)
+制作规范：[AI 视频白模制作指南](docs/blender-seedance-previs.md)
