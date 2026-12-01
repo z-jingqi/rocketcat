@@ -8,3 +8,5 @@
 | 002 | 《土豆吃火锅》 | [剧本](stories/002-potato-hotpot/screenplay.md) · [参考图](stories/002-potato-hotpot/reference/hotpot-table.jpg) |
 
 每个故事单独放在 `stories/` 下，用编号与短名称建目录。通过审核的 Blender 源文件如需入库，放在对应故事目录；临时渲染、缓存和生成废片不入库。
+
+制作参考：[Blender 白模与 Seedance 2.5 镜头预演](docs/blender-seedance-previs.md)
